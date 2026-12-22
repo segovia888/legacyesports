@@ -219,6 +219,9 @@
   <div class="top-nav">
     {% if current_user.is_authenticated %}
     <div class="user-controls">
+        {% if show_legacytrader %}
+            <a class="badge-pro" href="https://mi-cartera-ms-27.wigglygrant64.chatgpt.site/" target="_blank" rel="noopener noreferrer" style="color:var(--lec-lime);text-decoration:none">LegacyTrader</a>
+        {% endif %}
         {% if current_user.role == 'admin' %}
             <a href="{{ url_for('admin_panel') }}" class="badge-pro" style="background:var(--lec-orange); color:black; text-decoration:none; margin-right:5px;">
                 <i class="fas fa-users-cog"></i> ADMIN
